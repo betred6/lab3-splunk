@@ -19,6 +19,8 @@ flowchart LR
     end
 ```
 
+![Lab 3 architecture diagram](lab3-splunk-architecture-diagram.png)
+
 ## What was built
 
 1. **Indexer** — Splunk Enterprise 10.2.2 on `splunkvm`, receiver enabled on port **9997**, `windows_logs` index created, Splunk set to start on boot.
